@@ -1,0 +1,11 @@
+# macOS system files
+.DS_Store
+._*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Intermediate build artifacts (reproducible via build scripts)
+build/_tmp_vec/
+build/_poster_html/
